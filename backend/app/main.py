@@ -10,6 +10,7 @@ from pymongo.errors import ServerSelectionTimeoutError
 from .api.routes.chat import router as chat_router
 from .api.routes.health import router as health_router
 from .api.routes.media import router as media_router
+from .config import CORS_ORIGINS
 from .database.connection import ensure_indexes
 
 MONGO_DOWN_MESSAGE = "MongoDB is not available. Start the database containers with Docker Compose."
@@ -29,7 +30,7 @@ app = FastAPI(title="Media Assistant API", version="0.2.0", lifespan=lifespan)
 
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["http://localhost:3000", "http://127.0.0.1:3000"],
+    allow_origins=CORS_ORIGINS,
     allow_methods=["*"],
     allow_headers=["*"],
 )
