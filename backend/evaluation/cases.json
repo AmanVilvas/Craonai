@@ -1,0 +1,26 @@
+[
+  {
+    "question": "What does the sign say?",
+    "expected_terms": ["open at 2 pm"],
+    "expected_file": "market_scene.png",
+    "requires_timestamp": false
+  },
+  {
+    "question": "According to the recording, when does the farmers market open?",
+    "expected_terms": ["pm"],
+    "expected_file": "market_audio.wav",
+    "requires_timestamp": true
+  },
+  {
+    "question": "Where is the market, and what does the first stall sell?",
+    "expected_terms": ["station", "apples"],
+    "expected_file": "market_audio.wav",
+    "requires_timestamp": true
+  },
+  {
+    "question": "In the video, what is on the stall and what time does the voice say it opens?",
+    "expected_terms": ["apples", "pm"],
+    "expected_file": "market_clip.mp4",
+    "requires_timestamp": true
+  }
+]
