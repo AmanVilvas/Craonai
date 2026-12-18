@@ -1,0 +1,8 @@
+# ignore everything, then allow only what the image needs
+*
+!backend/requirements.txt
+!backend/app
+!frontend/scripts
+
+**/__pycache__
+**/*.pyc
